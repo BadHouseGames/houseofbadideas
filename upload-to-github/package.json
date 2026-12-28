@@ -1,0 +1,29 @@
+{
+  "name": "house-of-bad-ideas",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "House of Bad Ideas - a co-op casino game for 1-8 friends with one shared bank. Virtual money only.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:fast": "vitest run --exclude tests/probability.test.ts",
+    "balance": "tsx sim/balance.ts",
+    "e2e": "node e2e/run.mjs"
+  },
+  "dependencies": {
+    "peerjs": "^1.5.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "peer": "^1.0.2",
+    "playwright-core": "^1.49.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0",
+    "vitest": "^3.0.0"
+  }
+}
